@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Huyawo Research article components v1",
+  "type": "array",
+  "maxItems": 20,
+  "items": {
+    "type": "object",
+    "required": ["version", "id", "type", "title"],
+    "properties": {
+      "version": {"const": 1},
+      "id": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$", "minLength": 1, "maxLength": 64},
+      "type": {"enum": ["cards", "bar"]},
+      "title": {"type": "string", "minLength": 1, "maxLength": 150}
+    },
+    "allOf": [
+      {
+        "if": {"properties": {"type": {"const": "cards"}}},
+        "then": {
+          "required": ["items"],
+          "properties": {
+            "items": {
+              "type": "array", "minItems": 1, "maxItems": 12,
+              "items": {
+                "type": "object",
+                "required": ["title", "summary", "detail"],
+                "properties": {
+                  "title": {"type": "string", "minLength": 1, "maxLength": 90},
+                  "summary": {"type": "string", "minLength": 1, "maxLength": 150},
+                  "detail": {"type": "string", "minLength": 1, "maxLength": 400}
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {"properties": {"type": {"const": "bar"}}},
+        "then": {
+          "required": ["description", "unit", "max", "points"],
+          "properties": {
+            "description": {"type": "string", "minLength": 1, "maxLength": 600},
+            "unit": {"type": "string", "minLength": 1, "maxLength": 60},
+            "max": {"type": "number", "exclusiveMinimum": 0},
+            "sortLabel": {"type": "string", "minLength": 1, "maxLength": 80},
+            "tableLabel": {"type": "string", "minLength": 1, "maxLength": 80},
+            "labelHeading": {"type": "string", "minLength": 1, "maxLength": 80},
+            "points": {
+              "type": "array", "minItems": 1, "maxItems": 30,
+              "items": {
+                "type": "object",
+                "required": ["label", "value"],
+                "properties": {
+                  "label": {"type": "string", "minLength": 1, "maxLength": 100},
+                  "value": {"type": "number", "minimum": 0}
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}
