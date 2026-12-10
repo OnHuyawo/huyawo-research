@@ -4,4 +4,7 @@
 
 - [Huyawo Research](https://research.huyawo.com/): the lab's homepage and research topics.
 
-The three Lorem Ipsum entries currently shown on the site are layout demonstrations. They contain placeholder text and fictional data, not research findings.
+- [IA,
+computação quântica e a quarta dimensão: o que podemos testar?](https://research.huyawo.com/posts/ia-computacao-quantica-quarta-dimensao/pt/): Uma proposta de investigação sobre a detecção de informação, a
+combinação de tecnologias computacionais e suas possíveis aplicações no
+estudo da espiritualidade.

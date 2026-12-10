@@ -18,7 +18,7 @@ function filterArticles() {
     if (matches) count++;
   }
   $('empty').hidden = count > 0;
-  $('result-status').textContent = count + (count === 1 ? ' demo article found' : ' demo articles found');
+  $('result-status').textContent = new Intl.NumberFormat(document.documentElement.lang).format(count);
 }
 toggle.addEventListener('click', () => searchPanel(panel.hidden));
 panel.addEventListener('keydown', event => { if (event.key === 'Escape') { searchPanel(false); toggle.focus(); } });

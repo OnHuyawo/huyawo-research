@@ -60,7 +60,8 @@ let saved;
 try {saved = localStorage.getItem("huyawo-research-locale");} catch {}
 const current = new URL(location.href);
 const query = current.searchParams.get("lang");
-const code = known(query) ? query : known(saved) ? saved : "en";
+const fixed = document.documentElement.dataset.articleLocale;
+const code = known(fixed) ? fixed : known(query) ? query : known(saved) ? saved : "en";
 const rtl = language => language === "ar" || language === "fa";
 const dict = new Map();
 if (code !== "en") {
@@ -119,7 +120,7 @@ if (article) {
   document.title = "Huyawo Research | "+t("Research and engineering notes");
 }
 const originals = isArticle ? [] : document.querySelectorAll("#featured, .feature-description, #research-result h3");
-for (const node of originals) if (!isDemo) {node.lang="en"; node.dir="ltr";}
+for (const node of originals) if (!isDemo && !document.querySelector("[data-opening-listing]")) {node.lang="en"; node.dir="ltr";}
 const textWalker = document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode(node){
   const el = node.parentElement;
   if (!el || el.closest("script,style,[aria-hidden=true],.brand")) return NodeFilter.FILTER_REJECT;
@@ -141,7 +142,7 @@ for (const element of document.querySelectorAll("time[datetime]")) {
   if (Number.isFinite(stamp)) element.textContent=new Intl.DateTimeFormat(code,{dateStyle:"long",timeZone:"UTC",calendar:"gregory"}).format(stamp);
 }
 const annex=document.querySelector("[data-article-language]");
-if (isDemo || (code!==sourceCode && sourceCode==="en")) {
+if (isDemo || (!known(fixed) && code!==sourceCode && sourceCode==="en" && !document.querySelector("[data-opening-listing]"))) {
   if (article) {
     const notice = annex || document.createElement("p");
     notice.classList.add("article-language-notice");
@@ -165,7 +166,11 @@ for (const a of document.querySelectorAll("a[href]")) {
   const href=a.getAttribute("href");
   if (href.startsWith("#")) continue;
   const target=internalURL(href);
-  if(target) a.href=withLanguage(target,code).href;
+  if (target && a.hasAttribute("data-opening-link")) {
+    const articles = JSON.parse(document.querySelector("#huyawo-opening-links")?.textContent ?? "{}");
+    const localized = internalURL(articles[code], root);
+    if (localized) a.href=localized.href;
+  } else if(target) a.href=withLanguage(target,code).href;
 }
 const variants=readVariants();
 let mount = document.querySelector("[data-language-switcher]");
