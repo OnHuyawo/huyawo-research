@@ -1,0 +1,35 @@
+{
+  "site": "https://research.huyawo.com",
+  "publisher": "Huyawo Research",
+  "articles": {
+    "ai-quantum-computing-fourth-dimension": {
+      "default": "pt",
+      "published": "2026-12-10",
+      "author": {"name": "Antonio V. Franco", "url": "https://antoniovfranco.com/"},
+      "image": {"path": "/assets/opening-fourth-dimension-cover.jpg", "width": 1220, "height": 686},
+      "citations": [
+        "https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html",
+        "https://arxiv.org/abs/1611.02427",
+        "https://arxiv.org/abs/2112.00778"
+      ],
+      "descriptions": {
+        "ar": "مقترح بحثي يستخدم الذكاء الاصطناعي ومحاكاة الحوسبة الكمومية لدراسة كيفية تمييز الإشارات من الضوضاء. المقال يطرح فرضية ولا يعرض نتائج تجريبية.",
+        "de": "Antonio V. Franco skizziert, wie KI und simuliertes Quantencomputing helfen könnten, Signale von Rauschen zu unterscheiden. Ein Forschungsvorhaben, keine Ergebnisse.",
+        "el": "Ερευνητική πρόταση για τη διάκριση σήματος από θόρυβο με τεχνητή νοημοσύνη και προσομοίωση κβαντικών κυκλωμάτων. Δεν παρουσιάζονται πειραματικά αποτελέσματα.",
+        "en": "Antonio V. Franco proposes using AI and simulated quantum circuits to study how to tell a signal from noise. The article presents a hypothesis, not experimental results.",
+        "es": "Antonio V. Franco propone usar IA y circuitos cuánticos simulados para estudiar cómo distinguir una señal del ruido. El artículo plantea una hipótesis, sin resultados experimentales.",
+        "fa": "پیشنهادی پژوهشی برای تشخیص سیگنال از نویز با هوش مصنوعی و مدارهای کوانتومی شبیه‌سازی‌شده. مقاله یک فرضیه را طرح می‌کند و نتیجهٔ آزمایشی ارائه نمی‌دهد.",
+        "fr": "Antonio V. Franco propose d’étudier la distinction entre signal et bruit avec l’IA et des circuits quantiques simulés. L’article pose une hypothèse, sans résultats expérimentaux.",
+        "hi": "कृत्रिम बुद्धिमत्ता और सिमुलेट किए गए क्वांटम सर्किटों से संकेत और शोर के बीच अंतर करने का शोध प्रस्ताव। लेख एक परिकल्पना रखता है, प्रयोग के परिणाम नहीं।",
+        "it": "Antonio V. Franco propone di studiare come distinguere un segnale dal rumore con l’IA e circuiti quantistici simulati. L’articolo presenta un’ipotesi, non risultati sperimentali.",
+        "ja": "AIと量子回路のシミュレーションを使い、信号とノイズをどう見分けるかを調べる研究提案。実験結果ではなく、仮説と検証の進め方を紹介します。",
+        "ko": "인공지능과 양자 회로 시뮬레이션으로 신호를 잡음과 구별하는 방법을 살펴보는 연구 제안입니다. 실험 결과가 아니라 가설과 검증 계획을 소개합니다.",
+        "pt": "Antonio V. Franco propõe usar IA e circuitos quânticos simulados para estudar como distinguir um sinal do ruído. O artigo apresenta uma hipótese, não resultados de experimentos.",
+        "ru": "Предлагается исследовать, как отличить сигнал от шума с помощью ИИ и моделирования квантовых схем. В статье изложена гипотеза, а не результаты экспериментов.",
+        "tr": "Yapay zekâ ve kuantum devresi simülasyonlarıyla sinyali gürültüden ayırmayı inceleyen bir araştırma önerisi. Makale deney sonuçlarını değil, bir hipotezi sunuyor.",
+        "uk": "Пропозиція дослідити, як відрізняти сигнал від шуму за допомогою ШІ та моделювання квантових схем. У статті викладено гіпотезу, а не результати експериментів.",
+        "zh": "这是一项研究提案：利用人工智能和量子电路模拟，研究如何区分信号与噪声。文章提出的是假设与验证计划，不是实验结果。"
+      }
+    }
+  }
+}
