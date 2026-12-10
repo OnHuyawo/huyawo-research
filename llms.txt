@@ -5,6 +5,6 @@
 - [Huyawo Research](https://research.huyawo.com/): the lab's homepage and research topics.
 
 - [IA,
-computação quântica e a quarta dimensão: o que podemos testar?](https://research.huyawo.com/posts/ia-computacao-quantica-quarta-dimensao/pt/): Uma proposta de investigação sobre a detecção de informação, a
+computação quântica e a quarta dimensão: o que podemos testar?](https://research.huyawo.com/posts/ai-quantum-computing-fourth-dimension/pt/): Uma proposta de investigação sobre a detecção de informação, a
 combinação de tecnologias computacionais e suas possíveis aplicações no
 estudo da espiritualidade.
