@@ -3,6 +3,8 @@
   const widget = document.querySelector('[data-opening-signal]');
   if (!widget) return;
   const form = widget.querySelector('form');
+  const chart = widget.querySelector('.hr-opening-chart');
+  const legend = widget.querySelector('.hr-opening-legend');
   const get = name => form.elements.namedItem(name);
   const axis = widget.querySelector('.axis');
   const reference = widget.querySelector('.reference');
@@ -39,8 +41,10 @@
       n * jitter[i] + (interference ? .52 * pattern[(i + 1) % pattern.length] : 0));
     for (const key of ['amplitude','noise']) {
       const out = widget.querySelector('[data-output="' + key + '"]');
-      out.value = get(key).value + '%';
-      get(key).setAttribute('aria-valuetext', out.value);
+      const input = get(key);
+      out.value = input.value + '%';
+      input.style.setProperty('--opening-range', out.value);
+      input.setAttribute('aria-valuetext', out.value);
     }
     axis.setAttribute('d', 'M12,95L628,95');
     reference.setAttribute('d', path(pattern.map(v => .8 * v)));
@@ -63,5 +67,6 @@
   });
   draw();
   form.hidden = false;
-  widget.querySelector('svg').removeAttribute('hidden');
+  form.before(chart, legend);
+  chart.removeAttribute('hidden');
 })();
