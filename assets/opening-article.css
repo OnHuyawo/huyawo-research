@@ -7,7 +7,7 @@
   --opening-rail: #d8d8d8;
   --opening-hover: #f5f5f5;
   --opening-thumb: #fff;
-  --opening-blue: #2269c2;
+  --opening-blue: #4785da;
   --opening-reference: #697b91;
   background: var(--opening-bg);
   color: var(--opening-ink);
@@ -28,7 +28,6 @@
   --opening-rail: #515151;
   --opening-hover: #222;
   --opening-thumb: #f0f0f0;
-  --opening-blue: #79b3ff;
   --opening-reference: #9aa9bd;
 }
 
